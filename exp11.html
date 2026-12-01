@@ -1,0 +1,28 @@
+<html>
+<head>
+    <title>Light Bulb</title>
+</head>
+
+<body>
+
+    <h2>Bulb ON/OFF</h2>
+
+    <img id="bulb" src="bulb.png" width="150">
+
+    <br><br>
+
+    <button onclick="turnON()">ON</button>
+    <button onclick="turnOFF()">OFF</button>
+
+    <script>
+        function turnON() {
+            document.getElementById("bulb").src = "lightbulb.png";
+        }
+
+        function turnOFF() {
+            document.getElementById("bulb").src = "lightbulb(1).png";
+        }
+    </script>
+
+</body>
+</html>
